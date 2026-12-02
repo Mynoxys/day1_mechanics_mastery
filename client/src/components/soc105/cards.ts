@@ -647,7 +647,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u10-ethnicity-race",
     unitId: "u10",
     anchor: "u10-race",
-    front: "Ethnicity vs. race",
+    front: "What is the difference between ethnicity and race?",
+    frontSub: "Define each in one line, then say how they’re related (is one a type of the other?).",
     back: [
       ["Ethnicity", "cultural markers that set a group apart — at least one of language, dress, shared history, religion, ancestry."],
       ["Race", "a special type of ethnicity: the line is drawn on actual or purported physical characteristics — and usually ranked, one group on top."],
@@ -659,7 +660,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u10-grid",
     unitId: "u10",
     anchor: "u10-bias",
-    front: "Bias vs. prejudice vs. institutional discrimination vs. segregation",
+    front: "A person or an organization treats a racial group unequally. Which of the four terms is it — bias, prejudice, institutional discrimination, or segregation?",
+    frontSub: "Name the two questions that sort them, then define all four.",
     back: [
       ["Bias", "a person, unaware."],
       ["Prejudice", "a person, aware race/ethnicity is why."],
@@ -672,7 +674,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u10-racialization",
     unitId: "u10",
     anchor: "u10-racialization",
-    front: "Racialization — and why sociologists don’t chase “natural” race",
+    front: "What is racialization, and why do sociologists study it instead of biological race?",
+    frontSub: "Give the definition, the two arguments against a biological race–IQ link, and one piece of evidence from the census.",
     back: [
       "Racialization = socially constructed racial ascription. Powerful effects, but it reflects society’s interests and structures.",
       "No persuasive biological account; Herrnstein (1994) debunked in Inequality by Design: within-group gaps ≫ between-group gaps, and scores rise over time.",
@@ -683,7 +686,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u10-us-categories",
     unitId: "u10",
     anchor: "u10-whiteness",
-    front: "“No U.S. racial category can be taken for granted” — the four cases",
+    front: "The notes say no U.S. racial category can be taken for granted. What’s the example for each: White, Black, Latino, Asian-American?",
+    frontSub: "One line per group: what made the category contested, changing, or internally uneven?",
     back: [
       ["White", "contested: Catholics and the Irish were once targeted (1924 Klan poster, 1871/1881 cartoons)."],
       ["Black", "slavery → Reconstruction defeated → Jim Crow + Plessy (1896) → Brown (1954), Civil Rights Act (1964)."],
@@ -695,7 +699,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u10-empire-migration",
     unitId: "u10",
     anchor: "u10-empire",
-    front: "Empire → ethnic conflict → migration",
+    front: "Why are so many post-colonial states full of ethnic conflict — and how do sociologists explain the migration it causes?",
+    frontSub: "Explain the empire → borders → conflict chain, then contrast push/pull with the newer meso/micro approach.",
     back: [
       "Empires drew borders ignoring ethnicity → states inherit patchworks → minorities vs. majority (Middle East; India 1947).",
       ["Push / pull", "the old, crude view: reasons to leave / reasons to come."],
@@ -707,7 +712,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u10-ends",
     unitId: "u10",
     anchor: "u10-pluralism",
-    front: "Assimilation vs. pluralism vs. multiculturalism vs. retrenchment",
+    front: "What are the four ways a society can respond to racial and ethnic difference?",
+    frontSub: "Name and define all four, saying where (if anywhere) the difference survives. Bonus: why is there no consensus?",
     back: [
       ["Assimilation", "difference disappears — minority adopts majority culture (chosen or forced)."],
       ["Pluralism", "shared public life, different private life."],
@@ -721,8 +727,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u10-facts",
     unitId: "u10",
     anchor: "u10-race",
-    front: "Unit 10 big facts — guess first",
-    frontSub: "White share of the U.S. today, and for how long? Plessy → Brown? Where did 2010s Latino growth come from?",
+    front: "Unit 10 numbers: can you give each figure?",
+    frontSub: "1) White share of the U.S. today, and how long it’s projected to stay a majority  2) Years from Plessy to Brown  3) Where 2010s Latino, white, and Asian-American growth came from",
     back: [
       ["White", "still a majority (≈60%), projected to hold ~30 more years."],
       ["Plessy → Brown", "1896 → 1954: about 60 years of “separate but equal.”"],
@@ -735,7 +741,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u11-sex-gender",
     unitId: "u11",
     anchor: "u11-gender",
-    front: "Sex vs. gender",
+    front: "What is the difference between sex and gender?",
+    frontSub: "Define each, and give the words the notes use for each (male/female vs. masculine/feminine).",
     back: [
       ["Sex", "biological and anatomical differences — male/female are the modal categories (~1.5% of births can’t be categorized)."],
       ["Gender", "social expectations for behavior — masculine/feminine, with a big, ambiguous inter-gender middle."],
@@ -746,7 +753,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u11-extremes",
     unitId: "u11",
     anchor: "u11-significance",
-    front: "Sociobiology vs. radical gender constructionism vs. the sociological middle",
+    front: "How is biological sex related to gender? Give the two extreme positions and the view most sociologists hold.",
+    frontSub: "For each extreme: the claim, its evidence, and its flaw. Then state the sociological middle.",
     back: [
       ["Sociobiology", "sex largely determines gender. Evidence: hunter-gatherer divisions of labor, hormones. Flaws: epigenetics; can’t define sex biologically."],
       ["Radical constructionism", "no relationship at all. Evidence: passing, kids raised as the other gender. Flaw: ignores norms, coercion, organizations."],
@@ -758,7 +766,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u11-theories-1",
     unitId: "u11",
     anchor: "u11-liberal-feminism",
-    front: "Functionalism vs. liberal vs. radical feminism",
+    front: "What do functionalism, liberal feminism, and radical feminism each say causes gender inequality — and what should be done about it?",
+    frontSub: "One line per theory: the cause, then the fix (defend it, reform it, or rebuild it).",
     back: [
       ["Functionalism", "inequality persists because it keeps society going; roles “best fit” dispositions (Murdock 1949). Most conservative."],
       ["Liberal", "discrimination → reform within existing structures (laws, lawsuits, protest)."],
@@ -770,7 +779,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u11-theories-2",
     unitId: "u11",
     anchor: "u11-intersectional-feminism",
-    front: "Black & intersectional feminism vs. postmodern feminism",
+    front: "How do Black/intersectional feminism and postmodern feminism challenge the idea that “woman” is one self-evident group?",
+    frontSub: "Give each theory’s starting observation and what it says to do about it.",
     back: [
       "Both reject a self-evident “woman” (the first three theories assume one).",
       ["Intersectional", "“all women” claims reflected white, middle/upper-class women → race × class × gender; build coalitions, listen first."],
@@ -782,7 +792,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u11-patriarchy",
     unitId: "u11",
     anchor: "u11-patriarchy",
-    front: "Patriarchy — and what “liberal” and “radical” really mean",
+    front: "What is patriarchy — and what do “liberal” and “radical” mean in liberal vs. radical feminism?",
+    frontSub: "Define patriarchy, then give the course meaning of each word (not the everyday political meaning).",
     back: [
       ["Patriarchy", "domination of women by men throughout social structure and over time — not one sexist act."],
       ["Liberal", "reform, not revolution, inside existing structures — not party politics."],
@@ -793,7 +804,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u11-parity",
     unitId: "u11",
     anchor: "u11-workforce-parity",
-    front: "Where gender inequality is shrinking vs. persisting",
+    front: "Where is gender inequality shrinking, and where does it persist?",
+    frontSub: "Name the areas in each list, and explain why delayed marriage counts as a sign of progress.",
     back: [
       ["Shrinking", "education (women ahead), labor force, pay gap — and delayed marriage is the sign (better prospects → marry later)."],
       ["Persisting", "housework and sexual harassment/violence."],
@@ -804,8 +816,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u11-facts",
     unitId: "u11",
     anchor: "u11-workforce-parity",
-    front: "Unit 11 big facts — guess first",
-    frontSub: "Median marriage age 1960 vs. 2010? Degrees by 39? Pay gap for young workers? Women in the global workforce?",
+    front: "Unit 11 numbers: can you give each figure?",
+    frontSub: "1) Median marriage age, 1960 vs. 2010 (women/men)  2) BA by age 39, women vs. men  3) Pay gap for young workers  4) Share of adult women worldwide in the workforce",
     back: [
       ["Marriage age", "20 / 22 (1960) → 27 / 29 (2010), women / men."],
       ["BA by 39", "women 40% vs. men 31%."],
@@ -817,8 +829,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u11-facts-2",
     unitId: "u11",
     anchor: "u11-gendered-violence",
-    front: "Housework and violence — guess first",
-    frontSub: "Cohabiting: what happens to housework? U.S. attempted/completed rape, women vs. men?",
+    front: "Unit 11 numbers on the home and violence: can you give each figure?",
+    frontSub: "1) What happens to each partner’s housework when a man and woman move in together  2) U.S. attempted/completed rape, women vs. men  3) The one reporting country that breaks the pattern",
     back: [
       ["Housework", "women save men ≈1 hour/week but do ≈7 more hours themselves."],
       ["Violence", "≈1 in 6 women vs. 1 in 33 men; women more victimized in every reporting country except Iceland."],
@@ -830,7 +842,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u13-power",
     unitId: "u13",
     anchor: "u13-power",
-    front: "Power vs. legitimate power vs. citizens",
+    front: "What is power, what makes it legitimate, and what does legitimate power create?",
+    frontSub: "Define power (narrow and broad versions), legitimacy, and citizens. Bonus: why is there no single definition of power?",
     back: [
       ["Power", "ability to achieve aims (narrow: even against resistance; broad: constituting identities and relations)."],
       ["Legitimate", "justified by widely shared beliefs — most power, not brute force."],
@@ -842,7 +855,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u13-history",
     unitId: "u13",
     anchor: "u13-nation-state",
-    front: "Direct democracy → monarchies/empires → nation-states",
+    front: "How did collective decision-making change from hunter-gatherers to today?",
+    frontSub: "Name the three stages in order, and say what each one was and why it gave way to the next.",
     back: [
       ["Direct democracy", "hunter-gatherers: everyone debates to consensus. Doesn’t scale."],
       ["Monarchies/empires", "undesignated rule by descent or supernatural claim — most of history."],
@@ -853,7 +867,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u13-state-nation",
     unitId: "u13",
     anchor: "u13-state",
-    front: "The state vs. the nation",
+    front: "What is the difference between the state and the nation?",
+    frontSub: "Define each. Are they naturally the same thing? Has any nation existed “from time immemorial”?",
     back: [
       ["State", "an organization claiming a monopoly on legitimate force in a territory."],
       ["Nation", "a cultural formation claiming one common ethnic identity in a territory."],
@@ -865,7 +880,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u13-rights",
     unitId: "u13",
     anchor: "u13-civil-rights",
-    front: "Civil vs. political vs. social rights",
+    front: "What are the three kinds of rights nation-states give citizens — and what do citizens give in exchange?",
+    frontSub: "Define civil, political, and social rights with an example of each.",
     back: [
       ["Civil", "legal limits on state power."],
       ["Political", "choose representatives — or be one."],
@@ -878,7 +894,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u13-pathways",
     unitId: "u13",
     anchor: "u13-identity-rituals",
-    front: "Making the nation fit the state — three pathways",
+    front: "How can a state make “the nation” match “the state”? Give the three pathways.",
+    frontSub: "Name each pathway and what it does to ethnic differences (erase, cover, or unite against something).",
     back: [
       ["Forced assimilation", "enforce sameness (one school language)."],
       ["Identity rituals", "overlay difference with invented national ceremonies."],
@@ -890,7 +907,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u13-movements",
     unitId: "u13",
     anchor: "u13-social-movements",
-    front: "Social movements vs. revolution — and why movements emerge",
+    front: "What is a social movement, how is it different from a revolution, and why do movements emerge?",
+    frontSub: "Define both, then give the Marx-descended explanation (and its two fuels) plus the other reason movements form.",
     back: [
       ["Social movement", "large group seeking to accomplish or block change; usually reform."],
       ["Revolution", "violent overthrow of the political and social order, rebuilt to a plan. Exceptional."],
@@ -902,7 +920,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u13-success",
     unitId: "u13",
     anchor: "u13-structural-opportunity",
-    front: "What a movement needs to succeed",
+    front: "What three things does a social movement need to succeed?",
+    frontSub: "Name and define all three, and the tension inside the third one.",
     back: [
       ["Structural opportunity", "pockets away from state power to organize."],
       ["People and resources", "personnel, places, funds."],
@@ -916,7 +935,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-basics",
     unitId: "u14",
     anchor: "u14-work",
-    front: "Work vs. the economy vs. occupation",
+    front: "What is the difference between work, the economy, and an occupation?",
+    frontSub: "Define each, and explain the debate over what counts as “work.”",
     back: [
       ["Work", "tasks taking mental/physical effort — any effort, or only effort for a social good? (“art for art’s sake”)"],
       ["Economy", "how work is organized; the system that distributes its products."],
@@ -927,7 +947,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-history",
     unitId: "u14",
     anchor: "u14-subsistence",
-    front: "Division of labor, technology, trade — subsistence → industrial",
+    front: "What are the two universal features of economic life, and how did production change about 300–400 years ago?",
+    frontSub: "Name the two universals, then contrast subsistence production with industrial manufacturing (with dates).",
     back: [
       ["Universals", "division of labor (specialized, interdependent) + technology (knowledge applied to nature). Trade grows with both."],
       ["Subsistence", "make nearly everything yourself; until ~400 years ago."],
@@ -938,7 +959,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-command-market",
     unitId: "u14",
     anchor: "u14-market-economy",
-    front: "Command vs. market economies — and commodities",
+    front: "How do command economies and market economies decide who gets what — and what is a commodity?",
+    frontSub: "Define both systems, then define commodity and name the three things that are commodities in a market economy.",
     back: [
       ["Command", "a central board allocates goods."],
       ["Market", "price allocates: what producers charge, what consumers pay."],
@@ -950,7 +972,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-capitalism",
     unitId: "u14",
     anchor: "u14-marx-capitalism",
-    front: "Two views of capitalism",
+    front: "What are the two views of capitalism in the notes, and where do they disagree?",
+    frontSub: "Explain the market-economy view, Marx’s M = M′ (what it stands for), and the one thing they disagree on.",
     back: [
       ["Market economy", "governed by price; well-functioning markets = most efficient allocation we know."],
       ["Marx: M = M′", "money = money + interest — money chasing returns regardless of what’s done; hides exploitation, makes society more divided and less stable."],
@@ -961,7 +984,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-fordism",
     unitId: "u14",
     anchor: "u14-fordism",
-    front: "Fordism vs. post-Fordism (+ standardization)",
+    front: "What is the difference between Fordism and post-Fordism — and what is standardization?",
+    frontSub: "Describe each with its key example product, then define standardization with its example.",
     back: [
       ["Fordism", "identical goods, tiny steps for less-skilled workers, mass production, one firm owns raw material → finished car (Model T, “any color… so long as it’s black”)."],
       ["Post-Fordism", "customization within limits, fewer workers, contracted production, product as individuality (iPhone)."],
@@ -973,7 +997,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-price",
     unitId: "u14",
     anchor: "u14-price",
-    front: "Price — classical vs. today",
+    front: "How are prices set — in classical economics vs. how economists see it today?",
+    frontSub: "Give both answers, the Beats example, and what prices hide from consumers.",
     back: [
       ["Classical", "supply and demand equilibrium."],
       ["Today", "“whatever people are willing to pay” → big profit margins (Beats: sold ~$100–200, ~$14 to make)."],
@@ -984,7 +1009,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-pay",
     unitId: "u14",
     anchor: "u14-salary",
-    front: "Salary vs. wage vs. contractual labor",
+    front: "What are the three ways workers get paid, and how are they different?",
+    frontSub: "Define salary, wage, and contractual labor, and give the university example for each.",
     back: [
       ["Salary", "paid regardless of time on any task (the professor)."],
       ["Wage", "paid for periods of time worked (TAs)."],
@@ -996,7 +1022,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-limits",
     unitId: "u14",
     anchor: "u14-limits-of-markets",
-    front: "Limits of markets",
+    front: "Why do markets have limits, and what goes wrong when they hit them?",
+    frontSub: "Explain the “fiction” markets rely on, give the two examples where it breaks, and name the three consequences.",
     back: [
       "Markets rest on the fiction of free choice — it fails in famine and emergency care (you can’t shop around).",
       ["Consequences", "perverse incentives (skip prevention → costly emergencies), morally intolerable suffering, a drift to monopoly."],
@@ -1007,7 +1034,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-work-today",
     unitId: "u14",
     anchor: "u14-casualization",
-    front: "Work today: casualization, outsourcing, gig, concentration, unions",
+    front: "What has happened to work under post-Fordism and corporate concentration?",
+    frontSub: "Define casualization, outsourcing, and the gig economy, and explain why strikes are near record lows.",
     back: [
       ["Casualization", "fewer direct hires, shorter, no benefits."],
       ["Outsourcing", "contracting production to other firms that squeeze labor costs."],
@@ -1020,7 +1048,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-future",
     unitId: "u14",
     anchor: "u14-gordon-growth",
-    front: "Gordon’s growth story and the AI tension",
+    front: "Where did 20th-century economic growth come from, and why is AI’s impact on productivity still unclear?",
+    frontSub: "Give Gordon’s argument with its example, how old the last big innovation wave is, and the notes’ evidence on AI.",
     back: [
       "20th-century boom = a cluster of productivity innovations (electric light → work longer, predictably).",
       "Since the internet (30+ years old): no comparable cluster.",
@@ -1031,8 +1060,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "u14-facts",
     unitId: "u14",
     anchor: "u14-corporate-concentration",
-    front: "Unit 14 big facts — guess first",
-    frontSub: "Apple’s value vs. countries? Strike activity today? Subsistence until when?",
+    front: "Unit 14 numbers: can you give each figure?",
+    frontSub: "1) Apple’s value, and how many countries have a bigger GDP  2) Where strike activity is today  3) Until when subsistence production was the norm",
     back: [
       ["Apple", "≈$5.15 trillion — only the U.S., China, Germany have bigger GDPs."],
       ["Strikes", "near all-time recorded lows."],
@@ -1045,7 +1074,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "x3-intersection",
     unitId: "u11",
     anchor: "u11-intersectional-feminism",
-    front: "Cross-chapter: intersectionality (U10 × U11)",
+    front: "How do Units 10 and 11 make the same point about big umbrella categories?",
+    frontSub: "Give the Unit 10 example (pan-ethnic labels) and the Unit 11 example (“all women”), and the shared lesson.",
     back: [
       "One big label hides very different groups.",
       ["U10", "“Latino” and “Asian-American” are pan-ethnic composites with uneven outcomes."],
@@ -1056,7 +1086,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "x3-biology",
     unitId: "u11",
     anchor: "u11-significance",
-    front: "Cross-chapter: biology vs. construction (U10 × U11)",
+    front: "How do Units 10 and 11 both handle the question of biology vs. society?",
+    frontSub: "Give the race answer and the gender answer, and what they have in common.",
     back: [
       ["Race", "no persuasive biological account → study racialization."],
       ["Gender", "reject sociobiology and radical constructionism → significance attached > the differences."],
@@ -1066,7 +1097,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "x3-assimilation",
     unitId: "u13",
     anchor: "u13-forced-assimilation",
-    front: "Cross-chapter: assimilation (U10) vs. forced assimilation (U13)",
+    front: "How is “assimilation” in Unit 10 different from “forced assimilation” in Unit 13?",
+    frontSub: "Say what each one is part of (responses to difference vs. nation-building), and how empire links the two chapters.",
     back: [
       ["U10 assimilation", "one of four responses to difference; minority adopts majority culture — consensual or not."],
       ["U13 forced assimilation", "a nation-building pathway; the state imposes cultural homogeneity to make nation = state."],
@@ -1077,7 +1109,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "x3-reform",
     unitId: "u13",
     anchor: "u13-revolution",
-    front: "Cross-chapter: reform vs. revolution (U11 × U13 × U14)",
+    front: "Where does the reform vs. revolution split show up across Units 11, 13, and 14?",
+    frontSub: "Give the Unit 13 definitions, then which feminism is reform vs. restructuring, then where unions fit.",
     back: [
       ["U13", "movements usually reform; revolution = violent overthrow of political and social order."],
       ["U11", "liberal feminism = reform within structures; radical = fundamental restructuring."],
@@ -1088,7 +1121,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "x3-markets-rights",
     unitId: "u14",
     anchor: "u14-regulated-composites",
-    front: "Cross-chapter: inequality across politics and economics (U13 × U14)",
+    front: "How do politics (Unit 13) and economics (Unit 14) connect on inequality?",
+    frontSub: "Explain how markets fail, how politics responds, where power shows up, and Marx’s two appearances.",
     back: [
       ["Markets fail", "no free choice (emergency care), perverse incentives, monopoly."],
       ["Politics answers", "social rights (state welfare) + regulation → composites."],
@@ -1100,7 +1134,8 @@ export const CURATED_CARDS: StudyCard[] = [
     id: "x3-work-gender",
     unitId: "u14",
     anchor: "u14-work",
-    front: "Cross-chapter: who does the work? (U10 × U11 × U14)",
+    front: "How do Units 10, 11, and 14 connect on the question of who does the work?",
+    frontSub: "Is housework “work”? What do the gender numbers show? How does labor-as-commodity show up in race history?",
     back: [
       ["Definition", "is unpaid housework “work”? Yes on the capacious definition — not an occupation."],
       ["Gender", "women ≈7 more hours of housework; paid-work gaps narrowing."],

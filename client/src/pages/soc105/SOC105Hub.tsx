@@ -7,7 +7,7 @@ import { Link } from "wouter";
 import { BookOpen, CalendarClock, Copy, Crosshair, Layers, Play, RotateCcw, Scale, Shuffle, Sparkles, XCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { ALL_QUESTIONS, EXAMS, REVIEW_SHARE, UNITS, UNIT_BY_ID } from "@/components/soc105/units";
+import { ALL_QUESTIONS, CONCEPT_BY_ID, EXAMS, REVIEW_SHARE, UNITS, UNIT_BY_ID, unitOf } from "@/components/soc105/units";
 import { examScore, missedQuestions, resetProgress, setExamPrefs, tally, useSelectedExam, useSocStore } from "@/components/soc105/store";
 import { Pill, ProgressBar, SKILL_COLOR, SocHeader } from "@/components/soc105/ui";
 import type { Skill } from "@/components/soc105/types";
@@ -164,6 +164,42 @@ export default function SOC105Hub() {
             )}
           </Card>
         </section>
+
+        {/* Cross-chapter threads (exams that define them) */}
+        {exam.threads && (
+          <section>
+            <h2 className="text-2xl font-bold mb-1">Where the chapters connect</h2>
+            <p className="text-muted-foreground mb-4 max-w-3xl">
+              Cross-chapter questions are likely here. Each thread has matching “commonly confused across sections” sets in the
+              unit guides and cross-chapter questions in the drills and mock.
+            </p>
+            <div className="grid md:grid-cols-2 gap-4">
+              {exam.threads.map((t) => (
+                <Card key={t.title} className="p-5 border-t-4" style={{ borderTopColor: "var(--soc-false-friend)" }}>
+                  <div className="text-sm font-semibold text-muted-foreground">
+                    Units {t.units.map((u) => UNIT_BY_ID[u].number).join(" × ")}
+                  </div>
+                  <h3 className="text-lg font-bold leading-snug">{t.title}</h3>
+                  <p className="text-[15px] leading-relaxed mt-2">{t.detail}</p>
+                  <div className="flex flex-wrap gap-1.5 mt-3">
+                    {t.conceptIds.map((id) => {
+                      const c = CONCEPT_BY_ID[id];
+                      const u = unitOf(id);
+                      if (!c || !u) return null;
+                      return (
+                        <Link key={id} href={`/soc105/unit/${u.id}#${id}`}>
+                          <span className="inline-block rounded-md border border-border px-2 py-0.5 text-xs hover:bg-muted cursor-pointer">
+                            {c.term} <span className="text-muted-foreground">· U{u.number}</span>
+                          </span>
+                        </Link>
+                      );
+                    })}
+                  </div>
+                </Card>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* How he tests */}
         <section>

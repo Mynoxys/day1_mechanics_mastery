@@ -52,6 +52,10 @@ jobs:
           VITE_BASE: /day1_mechanics_mastery/
         run: pnpm exec vite build
 
+      - name: Write static flashcard pages (soc105/cards/, soc105/cards.json)
+        # Plain-HTML copy of every card so non-JS fetchers see the content.
+        run: pnpm build:cards
+
       - name: Add SPA fallback (404.html)
         # GitHub Pages serves 404.html for unknown paths. Copying index.html
         # there lets deep links (e.g. /math, /cse114/schedule) boot the SPA
